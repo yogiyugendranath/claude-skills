@@ -9,7 +9,7 @@ Checked 22 December 2026 against Nepal Tourism Board pages, a published list of 
 | Gandaki गण्डकी | Muktinath, Mustang, about 3,800 m | Right cheek; goddess Gandaki Chandi | Muktinath is also sacred to Vishnu and to Buddhists. The exact shrine is not settled |
 | Mithila मिथिला | Janakpur region, near the India border | Left shoulder; goddess Uma | The exact site is not settled |
 
-Some lists count a fourth, Mahamaya, in Nepal.
+Some lists count a fourth, Mahamaya, in Nepal, but this guide has no confirmed place for it, and the common list of 51 puts Mahamaya in Kashmir. Say so if asked.
 
 ## 2. Called a Shakti Peeth locally or by tourism bodies
 | Place | Where | Note |

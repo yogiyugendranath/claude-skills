@@ -20,4 +20,6 @@ The names follow the Shiva Purana (Koti Rudra Samhita). Checked 22 December 2026
 Nearby groups (still long drives; ask about steps and walking, especially at Bhimashankar): Trimbakeshwar, Bhimashankar and Grishneshwar in Maharashtra; Ujjain and Omkareshwar in Madhya Pradesh; Somnath and Nageshwar in Gujarat.
 
 ## Credit for the Shakti Peetha list
-`shakti-peethas.md` is by Atul S. (2026), *Shakti Peetha dataset: the 51 and 18 Peetha lists, with disputed entries marked*, Tantra Vidya, https://tantravidya.in/shakti-peetha-list, used under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The layout was changed from CSV to a table; the entries are unchanged. It records one popular list and is not a verified register. This file is not covered by the MIT License of the rest of the project.
+Line to show the person: "List by Atul S., Tantra Vidya (tantravidya.in/shakti-peetha-list), CC BY 4.0. Lists differ."
+
+Full credit, for the record: `shakti-peethas.md` is by Atul S. (2026), *Shakti Peetha dataset: the 51 and 18 Peetha lists, with disputed entries marked*, Tantra Vidya, https://tantravidya.in/shakti-peetha-list, used under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The layout was changed from CSV to a table; the entries are unchanged. It records one popular list and is not a verified register. This file is not covered by the MIT License.

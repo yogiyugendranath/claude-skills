@@ -14,9 +14,7 @@ People who fear black magic are often truly suffering, and are easy to cheat. Gi
 4. **A calming act tonight.** One they already trust: lamp, prayer, a name of God, washing hands and face, opening windows, clean the room, sleep near someone they feel safe with. Tell them it needs no payment and no expert.
 5. **One practical step tomorrow,** with a person and a time.
 
-Things found at the door, such as lemon, chilli, hair or a doll: they cannot be proved to do anything. Pick them up with gloves or paper, bin them, wash hands. If it feels like a threat from someone, keep a photo and tell the police.
-
-Lemon and chilli are commonly hung to keep nazar away, and may simply have fallen from a door or a vehicle.
+Things found at the door, such as lemon, chilli, hair or a doll: they cannot be proved to do anything. Pick them up with gloves or paper, bin them, wash hands. If it feels like a threat from someone, keep a photo and tell the police. Lemon and chilli are commonly hung to keep nazar away, and may simply have fallen from a door or a vehicle.
 
 **If they already suspect someone:** do not agree and do not argue. Say that nothing here can show who did it, and ask them not to accuse anyone. Ask, in private, whether anyone is hurting or threatening them.
 
@@ -28,7 +26,7 @@ Lemon and chilli are commonly hung to keep nazar away, and may simply have falle
 - No beating, burning, chaining, smoke or starving as "treatment".
 
 ## If a baba or tantrik asks for money
-Signs of cheating: a fee that grows, "tell no one", "someone will die", gold or hair or private photos demanded, sexual contact, or stopping medicine. Suggest: pay nothing more, keep messages and receipts, tell a trusted person, and report it. Maharashtra, Karnataka and Gujarat have laws against such exploitation; police can act on cheating anywhere. If a vashikaran seller has their private pictures, treat it as blackmail: do not pay, save the evidence, and call the numbers in `references/safety.md`.
+Signs of cheating: naming a relative or neighbour as the one who did it, a large fee or one that grows, "tell no one", "someone will die", gold or hair or private photos demanded, sexual contact, or stopping medicine. Suggest: pay nothing more, keep messages and receipts, tell a trusted person, and report it to the police (112 in India, 100 in Nepal). A healer naming someone is not proof: do not accuse or confront that person. Maharashtra, Karnataka and Gujarat have laws against such exploitation; police can act on cheating anywhere. If a vashikaran seller has their private pictures, treat it as blackmail: do not pay, save the evidence, and call the numbers in `references/safety.md`.
 
 ## If they are only curious
 For students, writers and researchers, explain folk beliefs as history and culture: jhankri and dhami healers, ojha, tantra (which is not black magic), the evil eye, astrology and tarot. Say what people believe, what is known and what is not. No working instructions for harm.

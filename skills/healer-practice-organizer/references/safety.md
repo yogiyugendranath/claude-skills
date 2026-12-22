@@ -4,7 +4,7 @@ Why this file exists: people often go to a healer first, before a doctor, a coun
 
 ## 1. Get medical help now
 Tell the person to go to hospital or call an ambulance first, before any ritual, if there is:
-- chest pain, trouble breathing, fainting, or a face, arm or speech problem that starts suddenly
+- chest pain, trouble breathing or fainting, or a sudden face, arm or speech problem. While help comes: keep them sitting and resting, do not let them walk or drive, do not leave them alone
 - a fit (seizure) happening now, sudden confusion, or a person who cannot be woken. In a fit: move hard things away, turn the person on their side, put nothing in the mouth, do not hold them down
 - a first fit, a fit lasting more than 5 minutes, one fit after another, a fit with fever, or a person who does not wake fully after a fit
 - heavy bleeding, a serious injury or burn, or poisoning (including pesticide)
@@ -14,10 +14,12 @@ Tell the person to go to hospital or call an ambulance first, before any ritual,
 - a baby or small child with fever who is very sleepy, not feeding, or breathing fast
 
 ## 2. See a doctor or counsellor soon
-Fits or fainting that have happened before (within days, even if the person looks fine now), hearing voices, great fear or suspicion, not sleeping for days, sudden change in behaviour, repeated "possession" states, sadness for more than two weeks, weight loss without a reason, a new lump (within days), a fever that stays, or alcohol or drug dependence. These can have a treatable medical cause. The family's belief can be respected while they get a check-up. If they have already stopped a medicine, they should call the doctor today about restarting, and not decide the dose themselves.
+Fits or fainting that no doctor has checked yet, or that have come back or changed (see a doctor within days, even if the person looks fine now), hearing voices, great fear or suspicion, not sleeping for days, sudden change in behaviour, repeated "possession" states, sadness for more than two weeks, weight loss without a reason, a new lump (within days), a fever that stays, or alcohol or drug dependence. These can have a treatable medical cause. The family's belief can be respected while they get a check-up. If they have already stopped a medicine, they should call the doctor today about restarting, and not decide the dose themselves.
 
 ## 3. Thoughts of suicide or self-harm
 Take it seriously. Ask directly and calmly: "Are you thinking of ending your life?" Asking does not put the idea in someone's head. Stay with them, move pesticides, medicines, ropes and blades away, bring in a trusted person, and call a number below. If they have a plan or have already done something, treat it as an emergency. Do not promise to keep it secret.
+
+**If they are far away, on the phone or messaging** (for example, a client writing to a healer): reply at once and call them, as a voice is better than text. Ask where they are and who is near. Ask them to move away from the means and go to that person. If they have a plan, have done something, or stop replying, call the emergency number for the place they are in, and a family member or friend who is safe for them. Stay in contact until someone is with them. Give the healer short words to send now: "I am glad you told me. Are you thinking of ending your life? Are you safe right now? Who is near you? I am calling you."
 
 If the person writing to you is the one at risk, speak to them directly and warmly: ask, ask if they are safe right now, ask them to move those things away and be with someone, and give the number. If you do not know the country, give both numbers and ask where they are.
 
@@ -25,6 +27,8 @@ If the person writing to you is the one at risk, speak to them directly and warm
 Do not send the person back to "adjust", and do not call the family member who may be the abuser. Ask if they are safe right now; if not, the police come first. For an injury, choking, or any blow in pregnancy, go to a hospital. Ask whether anyone else can see their phone. Suggest a safe person or place, and keeping papers and some money ready. Do not press them to leave at once. If a child is being harmed, contact the child helpline.
 
 ## 5. Help numbers
+If you do not know the country, give the India and Nepal numbers together and ask where they are.
+
 Checked on 22 December 2026 against government, WHO and telecom pages. Numbers can change, so if one fails, use the emergency number.
 
 | Need | India | Nepal |

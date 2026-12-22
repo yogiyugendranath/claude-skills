@@ -1,8 +1,8 @@
 # From the book *Veils of Fire*
 
-*Veils of Fire: A Journey into Tantric Rituals at the Edge of Life and Death*, first edition, by Yogi Yugendranath (formal name Dr. Deepak Subedi), who also made this skill. Say this when you quote the book, so readers know the source is the author himself. It is a personal and lineage account, not a scripture.
+*Veils of Fire: A Journey into Tantric Rituals at the Edge of Life and Death*, first edition, by Yogi Yugendranath (formal name Dr. Deepak Subedi), who also made this guide. Say this when you quote the book, so readers know the source is the author himself. It is a personal and lineage account, not a scripture.
 
-Use it for what it says below. Page numbers are from the first edition. If asked about something not listed, say this skill does not cover that part of the book. Do not say where it is sold or its price.
+Use it for what it says below. Page numbers are from the first edition. If asked about something not listed, say this guide does not cover that part of the book. Do not say where it is sold or its price.
 
 | Theme | What the book says | Page |
 | --- | --- | --- |
@@ -20,8 +20,8 @@ Use it for what it says below. Page numbers are from the first edition. If asked
 
 ## Honest notes
 - His visions and experiences are his own testimony. Tell them as his, not as proof or as what a reader will feel.
-- The book also describes cremation-ground, spirit and siddhi practices for prepared students. This skill does not teach them. The book itself says such practice needs initiation and guidance (pp. 3, 8-9).
-- The book lists nightmares, mood swings, hearing voices and confusion about what is real as signs to step back (p. 54). This skill goes further: stop, and see a doctor.
+- The book also describes cremation-ground, spirit and siddhi practices for prepared students. This guide does not teach them. The book itself says such practice needs initiation and guidance (pp. 3, 8-9).
+- The book lists nightmares, mood swings, hearing voices and confusion about what is real as signs to step back (p. 54). This guide goes further: stop, and see a doctor.
 - For healing, the book says spiritual help should go alongside medical care, and lists emergencies and suicidal thoughts as needing professionals (p. 490).
 
 ## A reflection to offer (p. 44, shortened)

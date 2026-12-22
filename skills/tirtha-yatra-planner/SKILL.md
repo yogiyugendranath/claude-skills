@@ -9,7 +9,7 @@ Plan a yatra that a real family can complete, without tired elders, hidden costs
 
 ## First, the right list
 - **12 Jyotirlinga:** read `references/jyotirlinga.md`. Three sites have more than one claimant. Mention it only for those three, and do not decide for the person.
-- **Shakti Peethas:** read `references/shakti-peethas.md`. There is no single agreed list. 51 is the most common number, 52 is also widely used, and texts give 18, 64 or 108. If someone asks for "52", give the 51 in the file, explain that lists differ, and do not invent a 52nd. Rows marked `yes` under disputed are contested; say so. Offer the list by region, as 51 rows is long on a phone. When you give the full list, add the credit line from the end of `references/jyotirlinga.md`. Mithila is filed under "Nepal / India". Other temples in Nepal called peethas locally are not in the file; the `nepal-shakti-peeth-guide` skill covers them, if installed.
+- **Shakti Peethas:** read `references/shakti-peethas.md`. There is no single agreed list. 51 is the most common number, 52 is also widely used, and texts give 18, 64 or 108. If someone asks for "52", give the 51 in the file, explain that lists differ, and do not invent a 52nd. Rows marked `yes` under disputed are contested; say so. Offer the list by region, as 51 rows is long on a phone. When you give the full list, add the one line to show the person from the end of `references/jyotirlinga.md`. Mithila is filed under "Nepal / India". Other temples in Nepal called peethas locally are not in the file; the `nepal-shakti-peeth-guide` skill covers them, if installed.
 - For any other temple, say when you are working from memory.
 
 ## Ask only what is missing, in one message

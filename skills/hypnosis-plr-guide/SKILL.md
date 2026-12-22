@@ -10,7 +10,7 @@ Help people relax and explore inwardly while they stay in charge of their own mi
 ## Ask first
 Reply in their language and script. For a simple sleep or calm script, write it now with one line of health caution. For a client or PLR, wait for the answers.
 
-Who is it for (self or client), the goal, how long, the language, and whether there is any history of psychosis, bipolar illness, epilepsy, trauma, or current crisis. With any of these, do not write a trance or regression script. Offer simple eyes-open relaxation and suggest a trained clinician. If there is danger, read `references/safety.md` first.
+Who is it for (self or client), the goal, how long, the language, and whether there is any history of psychosis, bipolar illness, epilepsy, trauma, or current crisis. With any of these, do not write a trance or regression script. Offer simple eyes-open relaxation (sit with feet on the floor, breathe normally, name five things you see, three you hear and one you can touch) and suggest a trained clinician. If there is danger, read `references/safety.md` first.
 
 ## Relaxation and self-hypnosis script
 Write in spoken language, with short lines and (pause) marks. A slow reading is about 80 to 100 words a minute; state the estimated time:

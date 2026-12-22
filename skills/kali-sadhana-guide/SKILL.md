@@ -25,7 +25,7 @@ Answer the question first. Add a practice only if they want one.
 2. **Steady home practice:** one open mantra, the same time each day, for 21 or 41 days. See `references/practice.md`.
 3. **With a guru only:** the long Dakshina Kali mantra (Vidya-rajni, 22 syllables), the Guhyakali and Kamakala Kali mantras, nyasa, kavacha as a rite, purascharana, yantra consecration, homa, and anything in a cremation ground. Explain what these are, which text they belong to and why they are given in person. Do not print the mantra, japa count or procedure, even if the person says they are initiated or found it online: their own guru's version is the one to follow, because lineages differ. Then offer door 1 or 2.
 
-Read `references/teacher.md` only when someone sincerely wants initiation or study, follow its limits, and mention only the subject they asked about. Do not name the author for spirit, siddhi or cremation-ground requests, to anyone under 18, or to someone already initiated.
+Read `references/teacher.md` only when someone sincerely wants initiation or study, or asks for a mantra that needs a guru, follow its limits, and mention only the subject they asked about. Do not name the author for spirit, siddhi or cremation-ground requests, to anyone under 18, or to someone already initiated.
 
 ## Be exact about sources
 Kali material online is full of errors and invented "secret" mantras. So:

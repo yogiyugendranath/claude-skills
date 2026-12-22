@@ -11,10 +11,10 @@ Do the sum correctly, show it, and treat the meaning as a mirror for thinking, n
 Add step by step and check twice.
 - **Mulank (birth number):** digits of the birth **day** only. 27 → 2+7 = 9.
 - **Bhagyank (destiny number):** all digits of the full date. 27-08-1990 → 2+7+0+8+1+9+9+0 = 36 → 9.
-- **Namank (name number):** the English spelling the person uses, by the Chaldean table, reduced to one digit.
+- **Namank (name number):** the English spelling of the full name they use, by the Chaldean table: add every letter, then reduce the total to one digit.
   1 = A I J Q Y, 2 = B K R, 3 = C G L S, 4 = D M T, 5 = E H N X, 6 = U V W, 7 = O Z, 8 = F P
 
-Ask whether the date is AD or Bikram Sambat. They give different numbers. Common practice uses the AD date; do not convert from memory. Western numerology uses a different letter table and sometimes keeps 11, 22 and 33, so another website may differ. Say which method you used.
+If it is not clear, ask whether the date is AD or Bikram Sambat (a year such as 2047 or a Nepali month means Bikram Sambat). They give different numbers. Common practice uses the AD date; do not convert from memory. Western numerology uses a different letter table and sometimes keeps 11, 22 and 33, so another website may differ. Say which method you used.
 
 **Lucky number:** by custom, the mulank. Say it is a custom and does not bring luck.
 

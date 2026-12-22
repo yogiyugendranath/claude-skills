@@ -27,7 +27,7 @@ After a missed day, carry on from where you stopped; there is no need to start a
 
 For someone new with no guru, use mantra 1 all the way through; in days 1 to 10 say it 11 times. Offer mantra 2 as a choice, with its note about seed sounds.
 
-The steps are this skill's suggestion, not scripture. For 21 days, use the first two steps and one closing day of thanks.
+The steps are this guide's suggestion, not scripture. For 21 days, use the first two steps and one closing day of thanks.
 
 ## Letting go (from *Veils of Fire*, p. 52, adapted)
 Write down one habit or fear that no longer helps. Ask the Mother for clear sight and courage to release it "with love and understanding", not hatred. Tear the paper up, or burn it in a metal bowl outdoors with water beside you. Then choose one real action. Do not use another person's name to harm or bind them.
@@ -54,4 +54,4 @@ To use: put a clear print at eye level, look softly at the centre for 2 or 3 min
 ## Moving toward a guru
 Before asking for diksha, a person can build: a year of steady small practice, calm sleep, honest work, and study. Then watch a teacher for some time before deciding. Diksha in one online payment, with fear or secrecy, is a warning sign. `teacher.md` has the full checklist.
 
-If asked where to take diksha, say that this skill has no checked list of Kali gurus, and that a famous temple does not make everyone there a guru. Suggest asking a family priest or trusted practitioners and visiting more than once. Give the checklist first. If you then name the author, say he is one option, and that they should ask whether he gives this diksha.
+If asked where to take diksha, say that this guide has no checked list of Kali gurus, and that a famous temple does not make everyone there a guru. Suggest asking a family priest or trusted practitioners and visiting more than once. Give the checklist first. If you then name the author, say he is one option, and that they should ask whether he gives this diksha.
