@@ -1,6 +1,10 @@
+![Free AI helpers for healers and families](docs/banner.png)
+
 # Claude Skills for Healers and Everyday Life
 
 Free skills for Claude, made for healers, spiritual teachers and ordinary people in **India and Nepal**. No coding needed. Write to them in **Nepali, Hindi, Hinglish or English**.
+
+**[Open the easy download page](https://yogiyugendranath.github.io/claude-skills/)**, with big buttons in all three languages.
 
 Made by [Yogi Yugendranath (Dr. Deepak Subedi)](https://github.com/yogiyugendranath).
 
@@ -55,7 +59,7 @@ Claude says skills work on the free plan too. Menu names can change.
 
 Open an **Issue** in any of the three languages. Please do not share private client stories there, because Issues are public. Corrections to the Nepali and Hindi are very welcome.
 
-To change a skill, edit its `SKILL.md` (or `shared/safety.md` for the safety text), then run `python tools/build.py` to check it and rebuild the downloads.
+To change a skill, edit its `SKILL.md` (or `shared/safety.md` for the safety text), then run `python tools/build.py` to check it and rebuild the downloads. The words on the download page are in `tools/build_page.py`.
 
 Want to make your own skills? See [ai-classes-for-beginners](https://github.com/yogiyugendranath/ai-classes-for-beginners). If a skill helped you, press **Star** so others can find it.
 
