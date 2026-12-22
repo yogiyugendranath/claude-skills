@@ -1,0 +1,26 @@
+{
+  "name": "himalayan-wisdom",
+  "displayName": "Himalayan Wisdom",
+  "version": "1.1.0",
+  "description": "Free skills for India and Nepal: Shakti Peeth, Devi and tantra, mantra, jyotish, numerology, healing and daily life, in Nepali, Hindi and English",
+  "author": {
+    "name": "Yogi Yugendranath",
+    "url": "https://drsubedi.academy"
+  },
+  "homepage": "https://yogiyugendranath.github.io/claude-skills/",
+  "repository": "https://github.com/yogiyugendranath/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "shakti-peeth",
+    "kali",
+    "tantra",
+    "mantra",
+    "jyotish",
+    "numerology",
+    "reiki",
+    "nepal",
+    "india"
+  ],
+  "privacyPolicyUrl": "https://github.com/yogiyugendranath/claude-skills/blob/directory/PRIVACY.md",
+  "supportUrl": "https://github.com/yogiyugendranath/claude-skills/issues"
+}
