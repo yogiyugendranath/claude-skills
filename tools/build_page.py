@@ -193,9 +193,9 @@ html = f'''<!DOCTYPE html>
 <p>{t("A skill can explain and plan. Initiation, and real practice, need a living teacher.",
       "Skill ले बुझाउन र योजना बनाउन सक्छ। दीक्षा र साँचो अभ्यासका लागि जीवित गुरु चाहिन्छ।",
       "Skill समझा सकती है और योजना बना सकती है। दीक्षा और सच्चे अभ्यास के लिए जीवित गुरु चाहिए।")}</p>
-<p>{t("Yogi Yugendranath made these skills and teaches the Nath tradition, Kali sadhana and Das Mahavidya, Lama Fera and ancestral healing. Contact him through",
-      "यी skills योगी युगेन्द्रनाथले बनाउनुभएको हो। उहाँ नाथ परम्परा, काली साधना र दश महाविद्या, लामा फेरा र पितृ उपचार सिकाउनुहुन्छ। सम्पर्क:",
-      "ये skills योगी युगेन्द्रनाथ ने बनाई हैं। वे नाथ परंपरा, काली साधना और दस महाविद्या, लामा फेरा और पितृ हीलिंग सिखाते हैं। संपर्क:")} <a href="https://drsubedi.academy">drsubedi.academy</a></p></section>
+<p>{t("Yogi Yugendranath made these skills and teaches the Nath tradition, Kali sadhana and Das Mahavidya, Reiki, Lama Fera, ancestral healing, hypnosis, past life regression and astral travel. Contact him through",
+      "यी skills योगी युगेन्द्रनाथले बनाउनुभएको हो। उहाँ नाथ परम्परा, काली साधना र दश महाविद्या, रेकी, लामा फेरा, पितृ उपचार, सम्मोहन, पूर्वजन्म प्रतिगमन र सूक्ष्म यात्रा सिकाउनुहुन्छ। सम्पर्क:",
+      "ये skills योगी युगेन्द्रनाथ ने बनाई हैं। वे नाथ परंपरा, काली साधना और दस महाविद्या, रेकी, लामा फेरा, पितृ हीलिंग, सम्मोहन, पूर्वजन्म प्रतिगमन और सूक्ष्म यात्रा सिखाते हैं। संपर्क:")} <a href="https://drsubedi.academy">drsubedi.academy</a></p></section>
 <section class="care" aria-labelledby="care"><h2 id="care">{t("Before you use it", "प्रयोग गर्नुअघि", "इस्तेमाल से पहले")}</h2>
 <p>{t("This is not a doctor or a counsellor, and AI can make mistakes. It will not promise a cure or tell anyone to stop medicine.",
       "यो डाक्टर वा परामर्शदाता होइन, र AI ले गल्ती गर्न सक्छ। यसले निको पार्ने वाचा गर्दैन, औषधि छोड्न पनि भन्दैन।",
