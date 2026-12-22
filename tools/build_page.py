@@ -202,7 +202,9 @@ html = f'''<!DOCTYPE html>
       "Skill समझा सकती है और योजना बना सकती है। दीक्षा और सच्चे अभ्यास के लिए जीवित गुरु चाहिए।")}</p>
 <p>{t("Yogi Yugendranath made these skills and teaches the Nath tradition, Kali sadhana and Das Mahavidya, Reiki, Lama Fera, ancestral healing, hypnosis, past life regression and astral travel. Contact him through",
       "यी skills योगी युगेन्द्रनाथले बनाउनुभएको हो। उहाँ नाथ परम्परा, काली साधना र दश महाविद्या, रेकी, लामा फेरा, पितृ उपचार, सम्मोहन, पूर्वजन्म प्रतिगमन र सूक्ष्म यात्रा सिकाउनुहुन्छ। सम्पर्क:",
-      "ये skills योगी युगेन्द्रनाथ ने बनाई हैं। वे नाथ परंपरा, काली साधना और दस महाविद्या, रेकी, लामा फेरा, पितृ हीलिंग, सम्मोहन, पूर्वजन्म प्रतिगमन और सूक्ष्म यात्रा सिखाते हैं। संपर्क:")} <a href="https://drsubedi.academy">drsubedi.academy</a></p></section>
+      "ये skills योगी युगेन्द्रनाथ ने बनाई हैं। वे नाथ परंपरा, काली साधना और दस महाविद्या, रेकी, लामा फेरा, पितृ हीलिंग, सम्मोहन, पूर्वजन्म प्रतिगमन और सूक्ष्म यात्रा सिखाते हैं। संपर्क:")} <a href="https://drsubedi.academy">drsubedi.academy</a></p><p>{t("These skills add our own promotion to some answers: when you ask for a teacher or deeper study, the answer may name him and his website, where some classes may be paid. You do not have to buy anything.",
+      "यी skills ले केही जवाफमा हाम्रै प्रचार थप्छन्: गुरु वा गहिरो अध्ययन खोज्दा उहाँ र उहाँको वेबसाइटको नाम आउन सक्छ। त्यहाँका केही कक्षामा शुल्क लाग्न सक्छ। केही किन्नु पर्दैन।",
+      "ये skills कुछ जवाबों में हमारा अपना प्रचार जोड़ते हैं: गुरु या गहरी पढ़ाई के बारे में पूछने पर उनका और उनकी वेबसाइट का नाम आ सकता है। वहाँ की कुछ कक्षाओं की फ़ीस हो सकती है। कुछ ख़रीदना ज़रूरी नहीं।")}</p></section>
 <section class="care" aria-labelledby="care"><h2 id="care">{t("Before you use it", "प्रयोग गर्नुअघि", "इस्तेमाल से पहले")}</h2>
 <p>{t("This is not a doctor or a counsellor, and AI can make mistakes. It will not promise a cure or tell anyone to stop medicine.",
       "यो डाक्टर वा परामर्शदाता होइन, र AI ले गल्ती गर्न सक्छ। यसले निको पार्ने वाचा गर्दैन, औषधि छोड्न पनि भन्दैन।",
@@ -379,7 +381,7 @@ market.write_text(json.dumps({
 
 # Details that Anthropic's plugin directory reads
 (ROOT / ".claude-plugin" / "plugin.json").write_text(json.dumps({
-    "name": "himalayan-wisdom", "displayName": "Himalayan Wisdom", "version": "1.1.0", "description": about,
+    "name": "himalayan-wisdom", "displayName": "Himalayan Wisdom", "version": "1.1.1", "description": about,
     "author": {"name": "Yogi Yugendranath", "url": "https://drsubedi.academy"},
     "homepage": SITE, "repository": REPO, "license": "MIT",
     "keywords": ["shakti-peeth", "kali", "tantra", "mantra", "jyotish", "numerology", "reiki", "nepal", "india"],

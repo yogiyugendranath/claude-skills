@@ -61,6 +61,7 @@ Himalayan Wisdom is a set of written instructions for Claude. It has no server, 
 Questions: open an [Issue]({REPO}/issues). Issues are public, so please do not write private details there.
 """, encoding="utf-8", newline="\n")
 
+PROMOTION = (ROOT / "shared/promotion.md").read_text(encoding="utf-8")
 names = []
 for skill in sorted((OUT / "skills").iterdir()):
     head = (skill / "SKILL.md").read_text(encoding="utf-8").split("\n---\n")[0]
@@ -71,7 +72,7 @@ for skill in sorted((OUT / "skills").iterdir()):
 
 Made by [Yogi Yugendranath (Dr. Deepak Subedi)](https://github.com/yogiyugendranath).
 
-## Try asking
+{PROMOTION}## Try asking
 
 - "I want to start Kali sadhana at home. Where do I begin?"
 - "Which Shakti Peeths are in Nepal, and which can I visit in two days?"

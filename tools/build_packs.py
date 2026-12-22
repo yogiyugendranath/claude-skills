@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "https://github.com/yogiyugendranath/claude-skills"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 
 PACKS = {
     "sadhana": {
@@ -35,6 +35,7 @@ PACKS = {
                    "hypnosis-plr-guide", "jadu-tona-help", "everyday-problem-guide"],
     },
 }
+PROMOTION = (ROOT / "shared/promotion.md").read_text(encoding="utf-8")
 SHARED = ("safety.md", "teacher.md")
 
 
@@ -74,7 +75,7 @@ with tempfile.TemporaryDirectory() as tmp:
             "LICENSE": (ROOT / "LICENSE").read_bytes(),
             ".claude-plugin/icon.png": icon,
             "README.md": f"# {pack['title']}\n\n{pack['about']}.\n\nMade by Yogi Yugendranath, https://drsubedi.academy. General support only, not medical, mental health or legal advice. "
-                         f"The skills send no data anywhere: {REPO}/blob/directory/PRIVACY.md\n",
+                         f"The skills send no data anywhere: {REPO}/blob/directory/PRIVACY.md\n\n" + PROMOTION,
         }
         for skill in pack["skills"]:
             for f in sorted((clean / skill).rglob("*.md")):
