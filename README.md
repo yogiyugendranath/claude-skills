@@ -1,8 +1,8 @@
 ![Free AI helpers for healers and families](docs/banner.png)
 
-# Claude Skills for Healers and Everyday Life
+# Claude Skills for Shakti Peeth, Tantra, Mantra, Jyotish, Healing and Everyday Life
 
-Free skills for Claude, made for healers, spiritual teachers and ordinary people in **India and Nepal**. No coding needed. Write to them in **Nepali, Hindi, Hinglish or English**.
+Free skills for Claude, made for seekers, healers, families and small shops in **India and Nepal**: Shakti Peeth and Jyotirlinga yatra, Kali and Das Mahavidya, mantra and yantra, kundli, numerology, Reiki and Lama Fera, fear of jadu tona, and daily problems. No coding needed. Write to them in **Nepali, Hindi, Hinglish or English**.
 
 **[Open the easy download page](https://yogiyugendranath.github.io/claude-skills/)**, with big buttons in all three languages.
 
@@ -14,13 +14,51 @@ Made by [Yogi Yugendranath (Dr. Deepak Subedi)](https://github.com/yogiyugendran
 
 A skill is a small folder of instructions that teaches Claude to do one job well. You add it once, and Claude uses it when the job comes up.
 
+<!-- skills -->
+
+### Healing (उपचार)
+
 | Skill | What it helps with | Try saying | Get it |
 | --- | --- | --- | --- |
-| **healer-session-guide** | Client questions, consent, safety check, session notes, aftercare | "I have a new client tomorrow who cannot sleep. What should I ask?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/healer-session-guide.zip) |
-| **healer-message-writer** | WhatsApp replies, posts and class notices, without false cure claims | "Write a WhatsApp notice in Nepali for my free Sunday meditation class" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/healer-message-writer.zip) |
-| **healer-practice-organizer** | Bookings, income and expenses, fees, weekly plan | "Make this week's accounts: Sita 1500 paid, Ram 2000 pending, rent 4000" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/healer-practice-organizer.zip) |
-| **everyday-problem-guide** | Calm, practical steps for family, money, exam, work and grief worries | "My father wants me to marry now, but I want to study. How do I talk to him?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/everyday-problem-guide.zip) |
-| **daily-sadhana-planner** | A small daily practice that fits your time, family and health | "I have 10 minutes in the morning. Make me a 21-day plan" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/daily-sadhana-planner.zip) |
+| **[healer-session-guide](skills/healer-session-guide)**<br>Look after a client well<br>Client को राम्रो हेरचाह | Questions to ask, consent, safety check, notes and aftercare. | "A new client who cannot sleep is coming tomorrow. What should I ask?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/healer-session-guide.zip) |
+| **[healer-message-writer](skills/healer-message-writer)**<br>Write messages people trust<br>भरोसा लाग्ने सन्देश लेख्ने | WhatsApp replies, posts and class notices, without false cure claims. | "Write a WhatsApp notice for my free Sunday meditation class." | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/healer-message-writer.zip) |
+| **[healer-practice-organizer](skills/healer-practice-organizer)**<br>Keep work and money in order<br>काम र पैसाको हिसाब | Bookings, income, expenses, fees and a weekly plan. | "Make this week's accounts: Sita paid 1500, Ram owes 2000, rent 4000." | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/healer-practice-organizer.zip) |
+| **[energy-healing-guide](skills/energy-healing-guide)**<br>Reiki, Lama Fera and energy healing<br>रेकी, लामा फेरा र ऊर्जा उपचार | Self-practice plans, session flow, class notes and honest words for clients. | "Make me a 21-day Reiki self-practice plan, 15 minutes a day." | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/energy-healing-guide.zip) |
+
+### Daily life (दैनिक जीवन)
+
+| Skill | What it helps with | Try saying | Get it |
+| --- | --- | --- | --- |
+| **[everyday-problem-guide](skills/everyday-problem-guide)**<br>Find the next step in a problem<br>समस्यामा अर्को कदम भेट्टाउने | Family, money, marriage, exams, work and grief, one calm step at a time. | "My father wants me to marry now, but I want to study. How do I talk to him?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/everyday-problem-guide.zip) |
+| **[jadu-tona-help](skills/jadu-tona-help)**<br>Fear of jadu tona, nazar or black magic<br>जादु टुना, नजर वा टुनामुनाको डर | Calm help, a next step, and how to spot a cheating baba. | "A baba wants 80,000 to remove black magic. What should I do?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/jadu-tona-help.zip) |
+| **[small-shop-helper](skills/small-shop-helper)**<br>Run a small shop or home business<br>सानो पसल वा घरेलु व्यवसाय | Prices, udhaar, reminders, stock, offers and daily accounts. | "Cloth costs 600 and a kurta takes me 3 hours. What price should I ask?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/small-shop-helper.zip) |
+
+### Devi, mantra (देवी, मन्त्र)
+
+| Skill | What it helps with | Try saying | Get it |
+| --- | --- | --- | --- |
+| **[devi-tantra-guide](skills/devi-tantra-guide)**<br>Kali, Das Mahavidya, Navadurga and tantra<br>काली, दश महाविद्या, नवदुर्गा र तन्त्र | Stories, meaning and simple home worship, without fear. | "Make a simple nine-day Navratri plan for a working person." | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/devi-tantra-guide.zip) |
+| **[mantra-yantra-guide](skills/mantra-yantra-guide)**<br>Mantra, yantra and japa<br>मन्त्र, यन्त्र र जप | What a mantra means, how to say it, and how to sit with a yantra. | "What does the Gayatri Mantra mean, and how do I start japa?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/mantra-yantra-guide.zip) |
+| **[gita-life-guide](skills/gita-life-guide)**<br>Bhagavad Gita for real life<br>जीवनका लागि भगवद्गीता | One verse, its plain meaning, and one step for today. | "I am afraid of my exam result. What does the Gita say?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/gita-life-guide.zip) |
+| **[daily-sadhana-planner](skills/daily-sadhana-planner)**<br>Build a small daily practice<br>सानो दैनिक साधना | A routine that fits your time, family and health. | "I have 10 minutes in the morning. Make me a 21-day plan." | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/daily-sadhana-planner.zip) |
+
+### Tirtha (तीर्थ)
+
+| Skill | What it helps with | Try saying | Get it |
+| --- | --- | --- | --- |
+| **[nepal-shakti-peeth-guide](skills/nepal-shakti-peeth-guide)**<br>Shakti Peeths and Devi temples of Nepal<br>नेपालका शक्तिपीठ र देवी मन्दिर | Guhyeshwari, Muktinath, Pathibhara, Manakamana, Dakshinkali and more. | "Which Shakti Peeths are in Nepal, and which can I visit in two days?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/nepal-shakti-peeth-guide.zip) |
+| **[tirtha-yatra-planner](skills/tirtha-yatra-planner)**<br>12 Jyotirlinga and Shakti Peeth yatra<br>12 ज्योतिर्लिङ्ग र शक्तिपीठ यात्रा | Honest lists, day plan, budget and care for elders. | "Plan Ujjain and Omkareshwar in 3 days with my 70-year-old mother." | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/tirtha-yatra-planner.zip) |
+
+### Jyotish, mind (ज्योतिष, मन)
+
+| Skill | What it helps with | Try saying | Get it |
+| --- | --- | --- | --- |
+| **[kundli-jyotish-guide](skills/kundli-jyotish-guide)**<br>Understand a kundli without fear<br>कुण्डली र चिना, डर बिना बुझ्ने | Rashi, dasha, Mangal dosha, Sade Sati and gun milan in simple words. | "They say I am manglik. What does it mean, and should I worry?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/kundli-jyotish-guide.zip) |
+| **[numerology-ank-jyotish](skills/numerology-ank-jyotish)**<br>Numerology (Ank Jyotish)<br>अङ्क ज्योतिष | Mulank, bhagyank and name number, worked out step by step. | "My birth date is 27 August 1990. What are my mulank and bhagyank?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/numerology-ank-jyotish.zip) |
+| **[hypnosis-plr-guide](skills/hypnosis-plr-guide)**<br>Self-hypnosis and past life regression<br>आत्म-सम्मोहन र पूर्वजन्म प्रतिगमन | Safe relaxation scripts, consent, neutral questions and aftercare. | "Write a 10-minute sleep relaxation script in English." | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/hypnosis-plr-guide.zip) |
+| **[astral-travel-journal](skills/astral-travel-journal)**<br>Astral travel, dreams and sleep paralysis<br>सूक्ष्म यात्रा, सपना र निद्रामा चल्न नसक्नु | A journal, a gentle practice, and calm answers to common fears. | "At night I wake and cannot move. Is this astral travel?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/astral-travel-journal.zip) |
+
+<!-- /skills -->
 
 ## How to install
 
@@ -32,7 +70,9 @@ A skill is a small folder of instructions that teaches Claude to do one job well
 
 Claude says skills work on the free plan too. Menu names can change.
 
-**Claude Code**: unzip the file and copy the skill's folder into `C:\Users\<your name>\.claude\skills` (Windows) or `~/.claude/skills` (Mac or Linux). Then restart Claude.
+**Claude Code plugin**: type `/plugin marketplace add yogiyugendranath/claude-skills`, then `/plugin install himalayan-wisdom@yogiyugendranath`
+
+**Claude Code by hand**: unzip the file and copy the skill's folder into `C:\Users\<your name>\.claude\skills` (Windows) or `~/.claude/skills` (Mac or Linux). Then restart Claude.
 
 **Another AI app**: open the skill's `SKILL.md` and `references/safety.md`, copy the text of both, and paste it at the start of a chat. We have only tested these with Claude.
 
@@ -47,6 +87,10 @@ Claude says skills work on the free plan too. Menu names can change.
 ये skills हीलर, आध्यात्मिक शिक्षक और आम लोगों के लिए मुफ़्त हैं। ऊपर **Download** दबाइए, फ़ाइल को unzip मत कीजिए, फिर Claude के [skills पेज](https://claude.ai/customize/skills/yours) पर जाकर **Upload skill** कीजिए। उसके बाद हिन्दी में ही लिखिए, जैसे: "कल नया client आ रहा है, क्या क्या पूछूँ?"
 
 यह डॉक्टर का विकल्प नहीं है। आपात स्थिति में **112**, और मन बहुत परेशान हो या आत्महत्या का विचार आए तो **14416** पर फ़ोन कीजिए।
+
+## Learn with a teacher
+
+A skill can explain and plan. It cannot give initiation or watch you practise. When someone wants to go deeper, some of these skills say openly that Yogi Yugendranath made them, that he can be contacted through [drsubedi.academy](https://drsubedi.academy), and that any teacher you trust is a good choice too. They do not do this when someone is ill, afraid or in danger. You can read the exact words in [teacher.md](shared/teacher.md).
 
 ## Please read: safety
 

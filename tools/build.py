@@ -1,4 +1,4 @@
-"""Copy the shared safety file into every skill, check the skills, and make the ZIP downloads.
+"""Copy the shared safety file into every skill (and teacher.md where it is used), check the skills, and make the ZIP downloads.
 
 Run from anywhere:  python tools/build.py
 """
@@ -17,6 +17,8 @@ for skill in sorted(p for p in (ROOT / "skills").iterdir() if p.is_dir()):
     shutil.copyfile(ROOT / "shared" / "safety.md", skill / "references" / "safety.md")
 
     text = (skill / "SKILL.md").read_text(encoding="utf-8")
+    if "`references/teacher.md`" in text:
+        shutil.copyfile(ROOT / "shared" / "teacher.md", skill / "references" / "teacher.md")
     head = re.match(r"---\nname: (.+)\ndescription: (.+)\n---\n", text)
     if not head:
         errors.append(f"{skill.name}: header must have only name and description")

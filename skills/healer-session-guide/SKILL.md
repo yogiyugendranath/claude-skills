@@ -55,7 +55,7 @@ Record what the client *said* and what was *done*. Write "client reports sleepin
 - **"Someone did black magic on me."** Respect the fear without confirming a culprit. Ask what has been happening, look for illness, grief, debt or family conflict beneath it, and offer a protective or calming practice from the healer's own tradition. Never help name a suspect.
 - **"Can you cure my cancer / diabetes / infertility?"** Give words to say: "I cannot cure this. Please continue with your doctor. I can support your peace of mind alongside."
 - **The client depends on the healer for every decision.** Suggest longer gaps between sessions, and questions that return the decision to them.
-- **Beyond the healer's skill.** Write a kind referral message. Referring on is good practice, not failure.
+- **Beyond the healer's skill.** Write a kind referral message. Referring on is good practice, not failure. If the healer asks for training, read `references/teacher.md`.
 
 ## Privacy
 Suggest initials instead of names, and remind the healer once, briefly, not to paste phone numbers, photos or ID details into an AI chat.

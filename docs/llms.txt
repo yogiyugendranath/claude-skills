@@ -1,0 +1,41 @@
+# Free Claude skills by Yogi Yugendranath
+
+> Free, open-source (MIT) Claude skills for healers, seekers, families and small shops in India and Nepal. They reply in Nepali, Hindi, Hinglish and English.
+
+Install: download a ZIP and upload it on the skills page at claude.ai.
+
+## Healing
+
+- [Look after a client well (Client को राम्रो हेरचाह)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-session-guide): Questions to ask, consent, safety check, notes and aftercare.
+- [Write messages people trust (भरोसा लाग्ने सन्देश लेख्ने)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-message-writer): WhatsApp replies, posts and class notices, without false cure claims.
+- [Keep work and money in order (काम र पैसाको हिसाब)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-practice-organizer): Bookings, income, expenses, fees and a weekly plan.
+- [Reiki, Lama Fera and energy healing (रेकी, लामा फेरा र ऊर्जा उपचार)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/energy-healing-guide): Self-practice plans, session flow, class notes and honest words for clients.
+
+## Daily life
+
+- [Find the next step in a problem (समस्यामा अर्को कदम भेट्टाउने)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/everyday-problem-guide): Family, money, marriage, exams, work and grief, one calm step at a time.
+- [Fear of jadu tona, nazar or black magic (जादु टुना, नजर वा टुनामुनाको डर)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/jadu-tona-help): Calm help, a next step, and how to spot a cheating baba.
+- [Run a small shop or home business (सानो पसल वा घरेलु व्यवसाय)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/small-shop-helper): Prices, udhaar, reminders, stock, offers and daily accounts.
+
+## Devi, mantra
+
+- [Kali, Das Mahavidya, Navadurga and tantra (काली, दश महाविद्या, नवदुर्गा र तन्त्र)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/devi-tantra-guide): Stories, meaning and simple home worship, without fear.
+- [Mantra, yantra and japa (मन्त्र, यन्त्र र जप)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/mantra-yantra-guide): What a mantra means, how to say it, and how to sit with a yantra.
+- [Bhagavad Gita for real life (जीवनका लागि भगवद्गीता)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/gita-life-guide): One verse, its plain meaning, and one step for today.
+- [Build a small daily practice (सानो दैनिक साधना)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/daily-sadhana-planner): A routine that fits your time, family and health.
+
+## Tirtha
+
+- [Shakti Peeths and Devi temples of Nepal (नेपालका शक्तिपीठ र देवी मन्दिर)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/nepal-shakti-peeth-guide): Guhyeshwari, Muktinath, Pathibhara, Manakamana, Dakshinkali and more.
+- [12 Jyotirlinga and Shakti Peeth yatra (12 ज्योतिर्लिङ्ग र शक्तिपीठ यात्रा)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/tirtha-yatra-planner): Honest lists, day plan, budget and care for elders.
+
+## Jyotish, mind
+
+- [Understand a kundli without fear (कुण्डली र चिना, डर बिना बुझ्ने)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/kundli-jyotish-guide): Rashi, dasha, Mangal dosha, Sade Sati and gun milan in simple words.
+- [Numerology (Ank Jyotish) (अङ्क ज्योतिष)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/numerology-ank-jyotish): Mulank, bhagyank and name number, worked out step by step.
+- [Self-hypnosis and past life regression (आत्म-सम्मोहन र पूर्वजन्म प्रतिगमन)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/hypnosis-plr-guide): Safe relaxation scripts, consent, neutral questions and aftercare.
+- [Astral travel, dreams and sleep paralysis (सूक्ष्म यात्रा, सपना र निद्रामा चल्न नसक्नु)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/astral-travel-journal): A journal, a gentle practice, and calm answers to common fears.
+
+## Teacher
+
+- [Yogi Yugendranath](https://drsubedi.academy): learning in person

@@ -24,7 +24,7 @@ Also give a **"bad day" version** of two minutes, so the chain does not break, a
 For a 21-day plan: week 1 only the habit, week 2 add a few minutes, week 3 settle. Include a tick chart (day 1 to 21) and say that a missed day means continue, not start again.
 
 ## Respect the tradition
-- Use widely known open practices (ॐ, राम, ॐ नमः शिवाय, गायत्री, ॐ मणि पद्मे हूँ) when they fit the person's own path. For initiated, tantric or secret practices, tell them to ask their own guru. Do not supply bija combinations, counts or procedures and call them traditional.
+- Use widely known open practices (ॐ, राम, ॐ नमः शिवाय, गायत्री, ॐ मणि पद्मे हूँ) when they fit the person's own path. For initiated, tantric or secret practices, tell them to ask their own guru. If they have none and want to learn, read `references/teacher.md`. Do not supply bija combinations, counts or procedures and call them traditional.
 - If you are not sure of a mantra's exact text or meaning, say so.
 - Say "in the tradition it is believed" for spiritual effects. Slow breathing and quiet sitting often help people feel calmer; do not promise more than that.
 - A question is welcome. Practice should make a person clearer and freer, not more afraid. Missing a day brings no punishment.

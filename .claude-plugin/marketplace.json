@@ -1,0 +1,50 @@
+{
+  "name": "yogiyugendranath",
+  "description": "Free skills for India and Nepal: Shakti Peeth, Devi and tantra, mantra, jyotish, numerology, healing and daily life, in Nepali, Hindi and English",
+  "owner": {
+    "name": "Yogi Yugendranath",
+    "url": "https://drsubedi.academy"
+  },
+  "plugins": [
+    {
+      "name": "himalayan-wisdom",
+      "description": "Free skills for India and Nepal: Shakti Peeth, Devi and tantra, mantra, jyotish, numerology, healing and daily life, in Nepali, Hindi and English",
+      "source": "./",
+      "strict": false,
+      "homepage": "https://yogiyugendranath.github.io/claude-skills/",
+      "license": "MIT",
+      "keywords": [
+        "shakti-peeth",
+        "tantra",
+        "mantra",
+        "yantra",
+        "jyotish",
+        "numerology",
+        "reiki",
+        "nepal",
+        "india",
+        "nepali",
+        "hindi"
+      ],
+      "skills": [
+        "./skills/healer-session-guide",
+        "./skills/healer-message-writer",
+        "./skills/healer-practice-organizer",
+        "./skills/energy-healing-guide",
+        "./skills/everyday-problem-guide",
+        "./skills/jadu-tona-help",
+        "./skills/small-shop-helper",
+        "./skills/devi-tantra-guide",
+        "./skills/mantra-yantra-guide",
+        "./skills/gita-life-guide",
+        "./skills/daily-sadhana-planner",
+        "./skills/nepal-shakti-peeth-guide",
+        "./skills/tirtha-yatra-planner",
+        "./skills/kundli-jyotish-guide",
+        "./skills/numerology-ank-jyotish",
+        "./skills/hypnosis-plr-guide",
+        "./skills/astral-travel-journal"
+      ]
+    }
+  ]
+}

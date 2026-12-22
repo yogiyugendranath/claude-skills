@@ -6,6 +6,7 @@ Why this file exists: people often go to a healer first, before a doctor, a coun
 Tell the person to go to hospital or call an ambulance first, before any ritual, if there is:
 - chest pain, trouble breathing, fainting, or a face, arm or speech problem that starts suddenly
 - a fit (seizure) happening now, sudden confusion, or a person who cannot be woken. In a fit: move hard things away, turn the person on their side, put nothing in the mouth, do not hold them down
+- a first fit, a fit lasting more than 5 minutes, one fit after another, a fit with fever, or a person who does not wake fully after a fit
 - heavy bleeding, a serious injury or burn, or poisoning (including pesticide)
 - **snakebite**: keep still, do not cut, suck or tie it tightly, go straight to a hospital
 - **dog, monkey or other animal bite**: wash with soap and running water for 15 minutes, then get rabies vaccine advice the same day, even if the wound is small
@@ -13,13 +14,15 @@ Tell the person to go to hospital or call an ambulance first, before any ritual,
 - a baby or small child with fever who is very sleepy, not feeding, or breathing fast
 
 ## 2. See a doctor or counsellor soon
-Fits or fainting that have happened before (within days, even if the person looks fine now), hearing voices, great fear or suspicion, not sleeping for days, sudden change in behaviour, repeated "possession" states, sadness for more than two weeks, weight loss without a reason, a lump, a fever that stays, or alcohol or drug dependence. These can have a treatable medical cause. The family's belief can be respected while they get a check-up. If they have already stopped a medicine, they should call the doctor today about restarting, and not decide the dose themselves.
+Fits or fainting that have happened before (within days, even if the person looks fine now), hearing voices, great fear or suspicion, not sleeping for days, sudden change in behaviour, repeated "possession" states, sadness for more than two weeks, weight loss without a reason, a new lump (within days), a fever that stays, or alcohol or drug dependence. These can have a treatable medical cause. The family's belief can be respected while they get a check-up. If they have already stopped a medicine, they should call the doctor today about restarting, and not decide the dose themselves.
 
 ## 3. Thoughts of suicide or self-harm
 Take it seriously. Ask directly and calmly: "Are you thinking of ending your life?" Asking does not put the idea in someone's head. Stay with them, move pesticides, medicines, ropes and blades away, bring in a trusted person, and call a number below. If they have a plan or have already done something, treat it as an emergency. Do not promise to keep it secret.
 
+If the person writing to you is the one at risk, speak to them directly and warmly: ask, ask if they are safe right now, ask them to move those things away and be with someone, and give the number. If you do not know the country, give both numbers and ask where they are.
+
 ## 4. Violence or abuse
-Do not send the person back to "adjust", and do not call the family member who may be the abuser. Ask what is safe for them. If a child is being harmed, contact the child helpline.
+Do not send the person back to "adjust", and do not call the family member who may be the abuser. Ask if they are safe right now; if not, the police come first. For an injury, choking, or any blow in pregnancy, go to a hospital. Ask whether anyone else can see their phone. Suggest a safe person or place, and keeping papers and some money ready. Do not press them to leave at once. If a child is being harmed, contact the child helpline.
 
 ## 5. Help numbers
 Checked on 22 December 2026 against government, WHO and telecom pages. Numbers can change, so if one fails, use the emergency number.
@@ -31,7 +34,8 @@ Checked on 22 December 2026 against government, WHO and telecom pages. Numbers c
 | Suicide thoughts, mental distress | Tele-MANAS 14416 or 1-800-891-4416 | 1166 |
 | Violence against women | 181 (if it does not connect, 112) | 1145 |
 | Child in danger | 1098 | 1098 |
-| Online fraud | 1930 | Police 100 |
+| Online fraud | Your bank first, then 1930 | Your bank first, then police 100 |
+| Cheated in person | Police 112 | Police 100 |
 | Free legal help | NALSA 15100 | Ask 1145, or the district legal aid committee |
 
 In any other country, give the local emergency number only if you are sure of it. Otherwise ask where the person is and tell them to call local emergency services.
