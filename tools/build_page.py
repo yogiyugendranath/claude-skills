@@ -187,6 +187,9 @@ html = f'''<!DOCTYPE html>
 <p>{t("Add one to Claude, then write to it the way you speak: Nepali, Hindi or English. No coding.",
       "Claude मा एउटा थप्नुहोस्, अनि बोलेजस्तै नेपाली, हिन्दी वा English मा लेख्नुहोस्। Coding जान्नु पर्दैन।",
       "Claude में एक जोड़िए, फिर जैसे बोलते हैं वैसे ही हिन्दी, नेपाली या English में लिखिए। Coding की ज़रूरत नहीं।")}</p>
+<p><a class="lead" href="start.html">{t("New here, or using ChatGPT or Gemini? Get a whole pack in one file",
+      "नयाँ हुनुहुन्छ, वा ChatGPT वा Gemini चलाउनुहुन्छ? पूरै प्याक एउटै फाइलमा लिनुहोस्",
+      "नए हैं, या ChatGPT या Gemini चलाते हैं? पूरा पैक एक ही फ़ाइल में लीजिए")}</a></p>
 </div>
 <nav aria-label="Skills"><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0Q50 16 100 0"/></svg><ul>{flags}</ul></nav>
 </header>
@@ -240,6 +243,97 @@ if(['en','ne','hi'].indexOf(l)>-1)set(l);
 '''
 (ROOT / "docs" / "index.html").write_text(html, encoding="utf-8", newline="\n")
 
+# Student start page: choose a pack, choose an AI app, first week
+def pick(app, kind):
+    return "".join(
+        f'<a class="btn" href="packs/{k}-{kind}" download aria-label="{name} for {app}">{t(*label)}</a>'
+        for k, name, label in (("sadhana", "Sadhana Pack", ("Sadhana Pack", "साधना प्याक", "साधना पैक")),
+                               ("healer", "Healer Pack", ("Healer Pack", "उपचारक प्याक", "हीलर पैक"))))
+
+
+def app(i, name, who, kind, todo):
+    return (f'<section class="app" aria-labelledby="{i}"><h2 id="{i}">{t(*name)}</h2><p>{t(*who)}</p><div class="picks">{pick(name[0], kind)}</div>'
+            f'<ol class="plain">{"".join(f"<li>{t(*x)}</li>" for x in todo)}</ol></section>')
+
+
+NEW_CHAT = ("Start a new chat and write a question from the list below.", "नयाँ chat खोल्नुहोस् र तलको सूचीबाट एउटा प्रश्न लेख्नुहोस्।", "नई chat खोलिए और नीचे की सूची से एक सवाल लिखिए।")
+SAVE_ZIP = ("Press the pack you want. Keep the ZIP file as it is.", "चाहिएको प्याक थिच्नुहोस्। ZIP फाइल unzip नगर्नुहोस्।", "जो पैक चाहिए उसे दबाइए। ZIP फ़ाइल को unzip मत कीजिए।")
+APPS = "".join([
+    app("claude", ("Claude", "Claude", "Claude"),
+        ("A free account is enough. Use a computer to add the pack.", "निःशुल्क खाता भए पुग्छ। प्याक थप्न कम्प्युटर चलाउनुहोस्।", "मुफ़्त अकाउंट काफ़ी है। पैक जोड़ने के लिए कंप्यूटर लीजिए।"),
+        "pack.zip", [SAVE_ZIP,
+         ('Open <a href="https://claude.ai/plugins">claude.ai/plugins</a>. Choose Add, then Upload plugin, and pick the file.',
+          '<a href="https://claude.ai/plugins">claude.ai/plugins</a> खोल्नुहोस्। Add, अनि Upload plugin थिचेर फाइल छान्नुहोस्।',
+          '<a href="https://claude.ai/plugins">claude.ai/plugins</a> खोलिए। Add, फिर Upload plugin दबाकर फ़ाइल चुनिए।'),
+         ("If it does not work, open Settings, then Capabilities, and turn on Code execution and file creation.",
+          "चलेन भने Settings, अनि Capabilities मा गएर Code execution and file creation खोल्नुहोस्।",
+          "न चले तो Settings, फिर Capabilities में जाकर Code execution and file creation चालू कीजिए।"), NEW_CHAT]),
+    app("chatgpt", ("ChatGPT", "ChatGPT", "ChatGPT"),
+        ("Adding a ZIP is not offered on every account. If you do not see it, use “Any AI app or phone” below.",
+         "ZIP थप्ने सुविधा सबै खातामा हुँदैन। नदेखिए तलको “जुनसुकै AI app वा फोन” प्रयोग गर्नुहोस्।",
+         "ZIP जोड़ने की सुविधा हर अकाउंट में नहीं होती। न दिखे तो नीचे “कोई भी AI app या फ़ोन” वाला तरीका लीजिए।"),
+        "pack.zip", [SAVE_ZIP,
+         ('On a computer, open <a href="https://chatgpt.com/plugins">chatgpt.com/plugins</a>.', 'कम्प्युटरमा <a href="https://chatgpt.com/plugins">chatgpt.com/plugins</a> खोल्नुहोस्।', 'कंप्यूटर पर <a href="https://chatgpt.com/plugins">chatgpt.com/plugins</a> खोलिए।'),
+         ("Choose Add ZIP file and pick the file.", "Add ZIP file थिचेर फाइल छान्नुहोस्।", "Add ZIP file दबाकर फ़ाइल चुनिए।"), NEW_CHAT]),
+    app("gemini", ("Google Gemini", "Google Gemini", "Google Gemini"),
+        ("You must be 18 or over. Add it on a computer.", "18 वर्ष पुगेको हुनुपर्छ। कम्प्युटरबाट थप्नुहोस्।", "उम्र 18 या उससे ज़्यादा होनी चाहिए। कंप्यूटर से जोड़िए।"),
+        "skill.zip", [SAVE_ZIP,
+         ('Open <a href="https://gemini.google.com">gemini.google.com</a>. In the side menu choose Customize, then Skills.', '<a href="https://gemini.google.com">gemini.google.com</a> खोल्नुहोस्। छेउको menu मा Customize, अनि Skills थिच्नुहोस्।', '<a href="https://gemini.google.com">gemini.google.com</a> खोलिए। साइड menu में Customize, फिर Skills दबाइए।'),
+         ("Choose Create, then Upload, and pick the file. Press Create again to finish.", "Create, अनि Upload थिचेर फाइल छान्नुहोस्। अन्तिममा फेरि Create थिच्नुहोस्।", "Create, फिर Upload दबाकर फ़ाइल चुनिए। आख़िर में फिर Create दबाइए।"), NEW_CHAT]),
+    app("any", ("Any AI app or phone", "जुनसुकै AI app वा फोन", "कोई भी AI app या फ़ोन"),
+        ("This is a plain text file. It works in any AI app that lets you attach a file. Attach it again in each new chat.",
+         "यो सादा text फाइल हो। फाइल attach गर्न मिल्ने जुनसुकै AI app मा चल्छ। हरेक नयाँ chat मा फेरि attach गर्नुहोस्।",
+         "यह सादी text फ़ाइल है। जिस AI app में फ़ाइल attach होती है, उसमें चलती है। हर नई chat में फिर से attach कीजिए।"),
+        "any-ai.txt", [
+         ("Press the pack you want. It saves one file.", "चाहिएको प्याक थिच्नुहोस्। एउटा फाइल save हुन्छ।", "जो पैक चाहिए उसे दबाइए। एक फ़ाइल save होगी।"),
+         ("Open your AI app, start a new chat and attach the file (often a + or paperclip).", "आफ्नो AI app मा नयाँ chat खोलेर फाइल attach गर्नुहोस् (प्रायः + वा paperclip चिन्ह)।", "अपने AI app में नई chat खोलकर फ़ाइल attach कीजिए (अक्सर + या paperclip का निशान)।"),
+         ("Write: “Use this file as your guide.” Then ask your question.", "लेख्नुहोस्: “यो फाइललाई आफ्नो guide मानेर जवाफ दिनुहोस्।” अनि प्रश्न सोध्नुहोस्।", "लिखिए: “इस फ़ाइल को अपना guide मानकर जवाब दीजिए।” फिर अपना सवाल पूछिए।")]),
+])
+by_id = {s[0]: s for s in SKILLS}
+ASK = [(("For sadhana", "साधनाका लागि", "साधना के लिए"), ["kali-sadhana-guide", "daily-sadhana-planner", "mantra-yantra-guide", "gita-life-guide", "nepal-shakti-peeth-guide"]),
+       (("For healers", "उपचारकका लागि", "हीलर के लिए"), ["healer-session-guide", "energy-healing-guide", "healer-message-writer", "healer-practice-organizer", "jadu-tona-help"])]
+asks = "".join(f'<div><h3>{t(*h)}</h3><ul>{"".join("<li>" + t(*by_id[i][3]) + "</li>" for i in ids)}</ul></div>' for h, ids in ASK)
+WEEK = [
+    ("Add one pack and ask one question from the list.", "एउटा प्याक थपेर सूचीबाट एउटा प्रश्न सोध्नुहोस्।", "एक पैक जोड़िए और सूची से एक सवाल पूछिए।"),
+    ("Ask the same thing in your own words and language.", "त्यही कुरा आफ्नै भाषा र शब्दमा सोध्नुहोस्।", "वही बात अपनी भाषा और अपने शब्दों में पूछिए।"),
+    ("Ask for a small plan: 10 minutes a day, or one client.", "सानो योजना माग्नुहोस्: दिनको 10 मिनेट, वा एक जना client।", "छोटी योजना माँगिए: रोज़ 10 मिनट, या एक client।"),
+    ("Do the plan. Write one line about how it felt.", "त्यो योजना गर्नुहोस्। कस्तो लाग्यो, एक लाइन लेख्नुहोस्।", "वह योजना कीजिए। कैसा लगा, एक लाइन लिखिए।"),
+    ("Tell the AI what was hard and ask it to make the plan easier.", "के गाह्रो भयो, AI लाई भन्नुहोस् र योजना सजिलो बनाउन लगाउनुहोस्।", "क्या मुश्किल लगा, AI को बताइए और योजना आसान करवाइए।"),
+    ("Ask “Where does this come from?” and check one source.", "“यो कुरा कहाँबाट आयो?” भनेर सोध्नुहोस् र एउटा स्रोत जाँच्नुहोस्।", "पूछिए “यह बात कहाँ से आई?” और एक स्रोत जाँचिए।"),
+    ("Keep what helped, drop the rest. Take your doubts to your teacher.", "काम लागेको राख्नुहोस्, अरू छोड्नुहोस्। शंका आफ्ना गुरुलाई सोध्नुहोस्।", "जो काम आया उसे रखिए, बाक़ी छोड़िए। शंका अपने गुरु से पूछिए।"),
+]
+week = "".join(f"<li>{t(*w)}</li>" for w in WEEK)
+
+top, rest = html.split("<nav aria-label", 1)
+head_part = top.replace(f'<script type="application/ld+json">{listing}</script>\n', "")
+for old, new in [
+    ("<title>Free Claude skills: Shakti Peeth, tantra, mantra, jyotish, healing | Yogi Yugendranath</title>", "<title>Start here: free Sadhana and Healer packs for Claude, ChatGPT and Gemini | Yogi Yugendranath</title>"),
+    (f'<link rel="canonical" href="{SITE}">', f'<link rel="canonical" href="{SITE}start.html">'),
+    (f'<meta property="og:url" content="{SITE}">', f'<meta property="og:url" content="{SITE}start.html">'),
+]:
+    assert head_part.count(old) == 1, old
+    head_part = head_part.replace(old, new)
+head_part = re.sub(r'(<meta name="description" content=")[^"]*', r"\1Two free packs for sadhana and healers, with simple steps for Claude, ChatGPT, Google Gemini and any AI app. In Nepali, Hindi and English.", head_part)
+head_part = re.sub(r'<p><a class="lead".*?</p>\n', "", head_part, flags=re.S)
+head_part = re.sub(r"<h1>.*?</p>", lambda m: "<h1>" + t("Start here", "यहाँबाट सुरु गर्नुहोस्", "यहाँ से शुरू कीजिए") + "</h1>\n<p>" + t(
+    "Two free packs for sadhana and for healers. Choose the AI app you already use, then follow the steps.",
+    "साधना र उपचारकका लागि दुइटा निःशुल्क प्याक। आफूले चलाइरहेको AI app छान्नुहोस्, अनि चरण पछ्याउनुहोस्।",
+    "साधना और हीलर के लिए दो मुफ़्त पैक। जो AI app आप चलाते हैं उसे चुनिए, फिर बताए कदम उठाइए।") + "</p>", head_part, flags=re.S)
+care = rest[rest.index('<section class="care" aria-labelledby="learn">'):]
+packs_table = "".join(f"<tr><th scope=\"row\">{t(*a)}</th><td>{t(*b)}</td></tr>" for a, b in [
+    (("Sadhana Pack", "साधना प्याक", "साधना पैक"), ("Kali and Devi, mantra and yantra, daily practice, Gita, Shakti Peeth and yatra, kundli, numerology, astral travel", "काली र देवी, मन्त्र र यन्त्र, दैनिक साधना, गीता, शक्तिपीठ र यात्रा, कुण्डली, अङ्क ज्योतिष, सूक्ष्म यात्रा", "काली और देवी, मंत्र और यंत्र, रोज़ की साधना, गीता, शक्तिपीठ और यात्रा, कुंडली, अंक ज्योतिष, सूक्ष्म यात्रा")),
+    (("Healer Pack", "उपचारक प्याक", "हीलर पैक"), ("Client sessions, Reiki and Lama Fera, messages, bookings and money, hypnosis and PLR, fear of jadu tona, everyday problems", "Client session, रेकी र लामा फेरा, सन्देश, booking र पैसा, सम्मोहन र PLR, जादु टुनाको डर, दैनिक समस्या", "Client session, रेकी और लामा फेरा, मैसेज, booking और पैसे, सम्मोहन और PLR, जादू टोने का डर, रोज़ की परेशानियाँ"))])
+start = f"""{head_part}<div class="wrap jump"><a href="#claude">Claude</a><a href="#chatgpt">ChatGPT</a><a href="#gemini">Gemini</a><a href="#any">{t("Any AI or phone", "अरू AI वा फोन", "कोई और AI या फ़ोन")}</a></div>
+</header>
+<main class="wrap start">
+<section aria-labelledby="packs"><h2 id="packs">{t("What is in each pack", "कुन प्याकमा के छ", "किस पैक में क्या है")}</h2><table class="packs"><tbody>{packs_table}</tbody></table></section>
+{APPS}
+<section aria-labelledby="ask"><h2 id="ask">{t("Ten questions to try", "सोधेर हेर्ने दस प्रश्न", "पूछकर देखने के दस सवाल")}</h2><div class="asks">{asks}</div></section>
+<section aria-labelledby="week"><h2 id="week">{t("Your first week", "तपाईंको पहिलो हप्ता", "आपका पहला हफ़्ता")}</h2><p>{t("One small step a day.", "दिनको एउटा सानो कदम।", "रोज़ एक छोटा कदम।")}</p><ol class="plain">{week}</ol></section>
+<section><p><a href="./">{t("See all 18 helpers one by one", "18 वटै सहायक एक एक गरी हेर्नुहोस्", "सभी 18 सहायक एक एक करके देखिए")}</a></p></section>
+{care}"""
+(ROOT / "docs" / "start.html").write_text(start, encoding="utf-8", newline="\n")
+
 # What search tools and AI assistants read
 (ROOT / "docs" / "llms.txt").write_text(
     "# Free Claude skills by Yogi Yugendranath\n\n"
@@ -247,6 +341,7 @@ if(['en','ne','hi'].indexOf(l)>-1)set(l);
     "They reply in Nepali, Hindi, Hinglish and English.\n\n"
     "Install in the Claude app: download a ZIP and upload it at https://claude.ai/customize/skills/yours without unzipping it.\n"
     "Install in Claude Code: `/plugin marketplace add yogiyugendranath/claude-skills`, then `/plugin install himalayan-wisdom@yogiyugendranath`.\n"
+    f"For ChatGPT, Google Gemini and other AI apps, or to add many at once: free Sadhana Pack and Healer Pack with steps in three languages at {SITE}start.html\n"
     "The skills name their sources, promise no cures or powers, and give help numbers for India and Nepal.\n\n"
     + "".join(f"## {word[0]}\n\n" + "".join(
         f"- [{title[0]} ({title[1]})]({REPO}/tree/main/skills/{i}): {what[0]} Example request: \"{ex[0]}\" [ZIP]({REPO}/raw/main/downloads/{i}.zip)\n" for i, title, what, ex in skills) + "\n"
@@ -255,7 +350,7 @@ if(['en','ne','hi'].indexOf(l)>-1)set(l);
     encoding="utf-8", newline="\n")
 (ROOT / "docs" / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-    f"<url><loc>{SITE}</loc><lastmod>{date.today()}</lastmod></url></urlset>\n", encoding="utf-8", newline="\n")
+    f"<url><loc>{SITE}</loc><lastmod>{date.today()}</lastmod></url><url><loc>{SITE}start.html</loc><lastmod>{date.today()}</lastmod></url></urlset>\n", encoding="utf-8", newline="\n")
 
 # README table
 table = "".join(

@@ -18,8 +18,8 @@ Being in group 2 or 3 does not make a place less sacred. Say that warmly, and do
 ## What to give
 Reply in their language and script.
 - **To learn:** where it is, the story as the tradition tells it, who worships there, and what is uncertain, in under 200 words.
-- **To visit:** ask only what is missing (start, days, who is going, health). Then a day table, rough budget marked as an estimate, and what to carry.
-- **Easy one-day Kathmandu route:** Guhyeshwari in the morning, Dakshinkali later, by local vehicle.
+- **To visit:** give a plan at once with your assumptions stated (for example, starting from Kathmandu), then ask what is missing (start, days, who is going, health). Give a day table, what to spend on (transport, food, room, offerings) and what to carry.
+- **Easy one-day Kathmandu route:** Guhyeshwari in the morning, Dakshinkali later, by local vehicle. **For a second day:** Bajrayogini at Sankhu and Palanchok Bhagwati, both east of the city, or Manakamana by road and cable car as one long day. Say that travel times and cable car hours must be checked locally.
 - **From home:** a lamp, the name of the place, its story and a quiet sitting.
 
 ## Ask or check before going
@@ -33,4 +33,4 @@ Reply in their language and script.
 - Agree the fee for any puja before it starts. No one can demand money through fear.
 - In illness or danger, read `references/safety.md`.
 
-For India or the full list of 51, use the `tirtha-yatra-planner` skill if it is installed. Otherwise say that this skill covers Nepal, and give only what you are sure of. If they want to learn sadhana, read `references/teacher.md`.
+For India or the full list of 51, use the `tirtha-yatra-planner` skill if it is installed. Otherwise say that this guide covers Nepal, and give only what you are sure of. If they want to learn sadhana, read `references/teacher.md`.

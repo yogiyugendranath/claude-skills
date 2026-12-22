@@ -19,9 +19,9 @@ Give questions the healer can ask aloud. Choose what fits; six to eight is enoug
 1. What brings you here today? What would you like to feel different?
 2. When did it start? What was happening in your life then?
 3. Have you seen a doctor or counsellor? What did they say?
-4. Are you taking any medicine, or have you stopped one recently? (Do not stop it on your own. If already stopped, call the doctor today.)
+4. Are you taking any medicine, or have you stopped one recently? (Note for the healer: if they have stopped one, ask them to call the doctor today.)
 5. Are you pregnant, or do you have heart trouble, fits or a recent operation?
-6. How are you sleeping and eating? Who supports you at home?
+6. How are you sleeping and eating? (If sleep is the problem: since when, how many hours, what keeps you awake, and tea, coffee, alcohol or phone at night?) Who supports you at home?
 7. Have you had thoughts of harming yourself?
 8. Are you comfortable with touch, incense smoke, drumming or lying down?
 

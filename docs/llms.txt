@@ -4,6 +4,7 @@
 
 Install in the Claude app: download a ZIP and upload it at https://claude.ai/customize/skills/yours without unzipping it.
 Install in Claude Code: `/plugin marketplace add yogiyugendranath/claude-skills`, then `/plugin install himalayan-wisdom@yogiyugendranath`.
+For ChatGPT, Google Gemini and other AI apps, or to add many at once: free Sadhana Pack and Healer Pack with steps in three languages at https://yogiyugendranath.github.io/claude-skills/start.html
 The skills name their sources, promise no cures or powers, and give help numbers for India and Nepal.
 
 ## Healing
