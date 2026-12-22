@@ -2,39 +2,42 @@
 
 > Free, open-source (MIT) Claude skills for healers, seekers, families and small shops in India and Nepal. They reply in Nepali, Hindi, Hinglish and English.
 
-Install: download a ZIP and upload it on the skills page at claude.ai.
+Install in the Claude app: download a ZIP and upload it at https://claude.ai/customize/skills/yours without unzipping it.
+Install in Claude Code: `/plugin marketplace add yogiyugendranath/claude-skills`, then `/plugin install himalayan-wisdom@yogiyugendranath`.
+The skills name their sources, promise no cures or powers, and give help numbers for India and Nepal.
 
 ## Healing
 
-- [Look after a client well (Client को राम्रो हेरचाह)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-session-guide): Questions to ask, consent, safety check, notes and aftercare.
-- [Write messages people trust (भरोसा लाग्ने सन्देश लेख्ने)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-message-writer): WhatsApp replies, posts and class notices, without false cure claims.
-- [Keep work and money in order (काम र पैसाको हिसाब)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-practice-organizer): Bookings, income, expenses, fees and a weekly plan.
-- [Reiki, Lama Fera and energy healing (रेकी, लामा फेरा र ऊर्जा उपचार)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/energy-healing-guide): Self-practice plans, session flow, class notes and honest words for clients.
+- [Look after a client well (Client को राम्रो हेरचाह)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-session-guide): Questions to ask, consent, safety check, notes and aftercare. Example request: "A new client who cannot sleep is coming tomorrow. What should I ask?" [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/healer-session-guide.zip)
+- [Write messages people trust (भरोसा लाग्ने सन्देश लेख्ने)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-message-writer): WhatsApp replies, posts and class notices, without false cure claims. Example request: "Write a WhatsApp notice for my free Sunday meditation class." [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/healer-message-writer.zip)
+- [Keep work and money in order (काम र पैसाको हिसाब)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-practice-organizer): Bookings, income, expenses, fees and a weekly plan. Example request: "Make this week's accounts: Sita paid 1500, Ram owes 2000, rent 4000." [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/healer-practice-organizer.zip)
+- [Reiki, Lama Fera and energy healing (रेकी, लामा फेरा र ऊर्जा उपचार)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/energy-healing-guide): Self-practice plans, session flow, class notes and honest words for clients. Example request: "Make me a 21-day Reiki self-practice plan, 15 minutes a day." [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/energy-healing-guide.zip)
 
 ## Daily life
 
-- [Find the next step in a problem (समस्यामा अर्को कदम भेट्टाउने)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/everyday-problem-guide): Family, money, marriage, exams, work and grief, one calm step at a time.
-- [Fear of jadu tona, nazar or black magic (जादु टुना, नजर वा टुनामुनाको डर)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/jadu-tona-help): Calm help, a next step, and how to spot a cheating baba.
-- [Run a small shop or home business (सानो पसल वा घरेलु व्यवसाय)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/small-shop-helper): Prices, udhaar, reminders, stock, offers and daily accounts.
+- [Find the next step in a problem (समस्यामा अर्को कदम भेट्टाउने)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/everyday-problem-guide): Family, money, marriage, exams, work and grief, one calm step at a time. Example request: "My father wants me to marry now, but I want to study. How do I talk to him?" [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/everyday-problem-guide.zip)
+- [Fear of jadu tona, nazar or black magic (जादु टुना, नजर वा टुनामुनाको डर)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/jadu-tona-help): Calm help, a next step, and how to spot a cheating baba. Example request: "A baba wants 80,000 to remove black magic. What should I do?" [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/jadu-tona-help.zip)
+- [Run a small shop or home business (सानो पसल वा घरेलु व्यवसाय)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/small-shop-helper): Prices, udhaar, reminders, stock, offers and daily accounts. Example request: "Cloth costs 600 and a kurta takes me 3 hours. What price should I ask?" [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/small-shop-helper.zip)
 
 ## Devi, mantra
 
-- [Kali, Das Mahavidya, Navadurga and tantra (काली, दश महाविद्या, नवदुर्गा र तन्त्र)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/devi-tantra-guide): Stories, meaning and simple home worship, without fear.
-- [Mantra, yantra and japa (मन्त्र, यन्त्र र जप)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/mantra-yantra-guide): What a mantra means, how to say it, and how to sit with a yantra.
-- [Bhagavad Gita for real life (जीवनका लागि भगवद्गीता)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/gita-life-guide): One verse, its plain meaning, and one step for today.
-- [Build a small daily practice (सानो दैनिक साधना)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/daily-sadhana-planner): A routine that fits your time, family and health.
+- [Kali, Das Mahavidya, Navadurga and tantra (काली, दश महाविद्या, नवदुर्गा र तन्त्र)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/devi-tantra-guide): Stories, meaning and simple home worship, without fear. Example request: "Make a simple nine-day Navratri plan for a working person." [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/devi-tantra-guide.zip)
+- [Maa Kali: forms, mantra, stotra and sadhana (माँ काली: रूप, मन्त्र, स्तोत्र र साधना)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/kali-sadhana-guide): Her forms, open mantras with meaning, Kali Puja at home and which texts to trust. Example request: "I want to start Kali sadhana at home. Where do I begin?" [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/kali-sadhana-guide.zip)
+- [Mantra, yantra and japa (मन्त्र, यन्त्र र जप)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/mantra-yantra-guide): What a mantra means, how to say it, and how to sit with a yantra. Example request: "What does the Gayatri Mantra mean, and how do I start japa?" [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/mantra-yantra-guide.zip)
+- [Bhagavad Gita for real life (जीवनका लागि भगवद्गीता)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/gita-life-guide): One verse, its plain meaning, and one step for today. Example request: "I am afraid of my exam result. What does the Gita say?" [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/gita-life-guide.zip)
+- [Build a small daily practice (सानो दैनिक साधना)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/daily-sadhana-planner): A routine that fits your time, family and health. Example request: "I have 10 minutes in the morning. Make me a 21-day plan." [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/daily-sadhana-planner.zip)
 
 ## Tirtha
 
-- [Shakti Peeths and Devi temples of Nepal (नेपालका शक्तिपीठ र देवी मन्दिर)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/nepal-shakti-peeth-guide): Guhyeshwari, Muktinath, Pathibhara, Manakamana, Dakshinkali and more.
-- [12 Jyotirlinga and Shakti Peeth yatra (12 ज्योतिर्लिङ्ग र शक्तिपीठ यात्रा)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/tirtha-yatra-planner): Honest lists, day plan, budget and care for elders.
+- [Shakti Peeths and Devi temples of Nepal (नेपालका शक्तिपीठ र देवी मन्दिर)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/nepal-shakti-peeth-guide): Guhyeshwari, Muktinath, Pathibhara, Manakamana, Dakshinkali and more. Example request: "Which Shakti Peeths are in Nepal, and which can I visit in two days?" [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/nepal-shakti-peeth-guide.zip)
+- [12 Jyotirlinga and Shakti Peeth yatra (12 ज्योतिर्लिङ्ग र शक्तिपीठ यात्रा)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/tirtha-yatra-planner): Honest lists, day plan, budget and care for elders. Example request: "Plan Ujjain and Omkareshwar in 3 days with my 70-year-old mother." [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/tirtha-yatra-planner.zip)
 
 ## Jyotish, mind
 
-- [Understand a kundli without fear (कुण्डली र चिना, डर बिना बुझ्ने)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/kundli-jyotish-guide): Rashi, dasha, Mangal dosha, Sade Sati and gun milan in simple words.
-- [Numerology (Ank Jyotish) (अङ्क ज्योतिष)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/numerology-ank-jyotish): Mulank, bhagyank and name number, worked out step by step.
-- [Self-hypnosis and past life regression (आत्म-सम्मोहन र पूर्वजन्म प्रतिगमन)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/hypnosis-plr-guide): Safe relaxation scripts, consent, neutral questions and aftercare.
-- [Astral travel, dreams and sleep paralysis (सूक्ष्म यात्रा, सपना र निद्रामा चल्न नसक्नु)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/astral-travel-journal): A journal, a gentle practice, and calm answers to common fears.
+- [Understand a kundli without fear (कुण्डली र चिना, डर बिना बुझ्ने)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/kundli-jyotish-guide): Rashi, dasha, Mangal dosha, Sade Sati and gun milan in simple words. Example request: "They say I am manglik. What does it mean, and should I worry?" [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/kundli-jyotish-guide.zip)
+- [Numerology (Ank Jyotish) (अङ्क ज्योतिष)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/numerology-ank-jyotish): Mulank, bhagyank and name number, worked out step by step. Example request: "My birth date is 27 August 1990. What are my mulank and bhagyank?" [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/numerology-ank-jyotish.zip)
+- [Self-hypnosis and past life regression (आत्म-सम्मोहन र पूर्वजन्म प्रतिगमन)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/hypnosis-plr-guide): Safe relaxation scripts, consent, neutral questions and aftercare. Example request: "Write a 10-minute sleep relaxation script in English." [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/hypnosis-plr-guide.zip)
+- [Astral travel, dreams and sleep paralysis (सूक्ष्म यात्रा, सपना र निद्रामा चल्न नसक्नु)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/astral-travel-journal): A journal, a gentle practice, and calm answers to common fears. Example request: "At night I wake and cannot move. Is this astral travel?" [ZIP](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/astral-travel-journal.zip)
 
 ## Teacher
 

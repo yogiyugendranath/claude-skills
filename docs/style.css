@@ -51,6 +51,7 @@ th,td{text-align:left;padding:.35rem .75rem .35rem 0;border-bottom:1px solid #e4
 thead th{font-weight:600}
 td a{display:inline-block;min-height:44px;line-height:44px;font-weight:600;font-size:1.25rem}
 footer{margin-top:5rem;background:var(--wine);color:var(--ivory);padding:2.5rem 0}
+.logo{display:block;width:min(100%,30rem);height:auto;margin-bottom:1.5rem}
 footer p{max-width:44rem}
 footer a{color:var(--gold);display:inline-block;padding:.6rem 1.25rem .6rem 0}
 @media(max-width:40rem){article{grid-template-columns:1fr;padding-left:1.5rem}nav svg{height:3.5rem}nav li:nth-child(1),nav li:nth-child(5){padding-top:1rem}nav li:nth-child(2),nav li:nth-child(4){padding-top:2.3rem}nav li:nth-child(3){padding-top:2.7rem}}

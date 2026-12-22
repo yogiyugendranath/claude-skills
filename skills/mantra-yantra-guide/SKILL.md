@@ -24,6 +24,8 @@ Open mantras anyone may use, each to be given only as written:
 
 The Ganesha and Durga mantras contain a seed sound and are fine as written; 108 is optional.
 
+For Kali mantras and stotras, use the kali-sadhana-guide skill if it is installed; it has a checked list.
+
 For any other text, give it only if you are sure of every syllable; otherwise point to a printed book or teacher. Never build a "custom" mantra and call it traditional.
 
 **Bija (seed) sounds** such as ह्रीं, क्लीं, क्रीं: explain that they are seed syllables linked with deities, and that lineages read them differently. Do not prescribe bija formulas, counts, nyasa or purascharana. In the tradition these come from a guru; read `references/teacher.md`.

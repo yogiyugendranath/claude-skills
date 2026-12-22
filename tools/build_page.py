@@ -57,6 +57,10 @@ GROUPS = [
          ("Kali, Das Mahavidya, Navadurga and tantra", "काली, दश महाविद्या, नवदुर्गा र तन्त्र", "काली, दस महाविद्या, नवदुर्गा और तंत्र"),
          ("Stories, meaning and simple home worship, without fear.", "कथा, अर्थ र घरमै गर्ने सरल पूजा, डर बिना।", "कथा, अर्थ और घर की सरल पूजा, बिना डर के।"),
          ("Make a simple nine-day Navratri plan for a working person.", "जागिर गर्ने मान्छेका लागि नवरात्रको नौ दिने सरल योजना बनाइदिनुहोस्।", "नौकरी करने वाले के लिए नवरात्रि की नौ दिन की सरल योजना बना दीजिए।")),
+        ("kali-sadhana-guide",
+         ("Maa Kali: forms, mantra, stotra and sadhana", "माँ काली: रूप, मन्त्र, स्तोत्र र साधना", "माँ काली: रूप, मंत्र, स्तोत्र और साधना"),
+         ("Her forms, open mantras with meaning, Kali Puja at home and which texts to trust.", "उहाँका रूप, अर्थसहित खुला मन्त्र, घरमा काली पूजा र भरोसा गर्न सकिने ग्रन्थ।", "उनके रूप, अर्थ सहित खुले मंत्र, घर पर काली पूजा और भरोसेमंद ग्रंथ।"),
+         ("I want to start Kali sadhana at home. Where do I begin?", "म घरमै काली साधना सुरु गर्न चाहन्छु। कहाँबाट सुरु गरूँ?", "मैं घर पर काली साधना शुरू करना चाहता हूँ। कहाँ से शुरू करूँ?")),
         ("mantra-yantra-guide",
          ("Mantra, yantra and japa", "मन्त्र, यन्त्र र जप", "मंत्र, यंत्र और जप"),
          ("What a mantra means, how to say it, and how to sit with a yantra.", "मन्त्रको अर्थ, उच्चारण, र यन्त्रसँग बसेर ध्यान गर्ने तरिका।", "मंत्र का अर्थ, उच्चारण, और यंत्र के साथ ध्यान का तरीक़ा।"),
@@ -151,7 +155,7 @@ html = f'''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Claude skills: Shakti Peeth, tantra, mantra, jyotish, healing | Yogi Yugendranath</title>
 <meta name="description" content="{len(SKILLS)} free Claude skills for India and Nepal: Shakti Peeth, Kali and Das Mahavidya, mantra, kundli, numerology, Reiki, jadu tona fear, daily life. In Nepali, Hindi and English.">
-<meta property="og:title" content="Free AI helpers for healers and families">
+<meta property="og:title" content="Free Claude skills by Yogi Yugendranath: Devi, mantra, jyotish, healing and daily life">
 <meta property="og:description" content="{len(SKILLS)} free downloads for India and Nepal, in Nepali, Hindi and English.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}">
@@ -214,6 +218,7 @@ html = f'''<!DOCTYPE html>
 </tbody></table></section>
 </main>
 <footer><div class="wrap">
+<img class="logo" src="logo.png" width="1350" height="188" loading="lazy" alt="Dr. Deepak Subedi, The Himalayan Shaman, Yogi Yugendranath">
 <p>{t("Made by Yogi Yugendranath (Dr. Deepak Subedi), Himalayan Shaman, author and AI teacher. Free to use, change and share.",
       "योगी युगेन्द्रनाथ (डा. दीपक सुवेदी) द्वारा निर्मित, हिमाली शमन, लेखक र AI शिक्षक। निःशुल्क चलाउन, बदल्न र बाँड्न सकिन्छ।",
       "योगी युगेन्द्रनाथ (डॉ. दीपक सुबेदी) ने बनाया, हिमालयी शमन, लेखक और AI शिक्षक। मुफ़्त इस्तेमाल कीजिए, बदलिए और बाँटिए।")}</p>
@@ -240,9 +245,11 @@ if(['en','ne','hi'].indexOf(l)>-1)set(l);
     "# Free Claude skills by Yogi Yugendranath\n\n"
     "> Free, open-source (MIT) Claude skills for healers, seekers, families and small shops in India and Nepal. "
     "They reply in Nepali, Hindi, Hinglish and English.\n\n"
-    "Install: download a ZIP and upload it on the skills page at claude.ai.\n\n"
+    "Install in the Claude app: download a ZIP and upload it at https://claude.ai/customize/skills/yours without unzipping it.\n"
+    "Install in Claude Code: `/plugin marketplace add yogiyugendranath/claude-skills`, then `/plugin install himalayan-wisdom@yogiyugendranath`.\n"
+    "The skills name their sources, promise no cures or powers, and give help numbers for India and Nepal.\n\n"
     + "".join(f"## {word[0]}\n\n" + "".join(
-        f"- [{title[0]} ({title[1]})]({REPO}/tree/main/skills/{i}): {what[0]}\n" for i, title, what, ex in skills) + "\n"
+        f"- [{title[0]} ({title[1]})]({REPO}/tree/main/skills/{i}): {what[0]} Example request: \"{ex[0]}\" [ZIP]({REPO}/raw/main/downloads/{i}.zip)\n" for i, title, what, ex in skills) + "\n"
         for g, c, ink, word, skills in GROUPS)
     + "## Teacher\n\n- [Yogi Yugendranath](https://drsubedi.academy): learning in person\n",
     encoding="utf-8", newline="\n")
@@ -271,8 +278,16 @@ market.write_text(json.dumps({
     "owner": {"name": "Yogi Yugendranath", "url": "https://drsubedi.academy"},
     "plugins": [{"name": "himalayan-wisdom", "description": about, "source": "./", "strict": False,
                  "homepage": SITE, "license": "MIT",
-                 "keywords": ["shakti-peeth", "tantra", "mantra", "yantra", "jyotish", "numerology", "reiki", "nepal", "india", "nepali", "hindi"],
+                 "keywords": ["shakti-peeth", "kali", "tantra", "mantra", "yantra", "jyotish", "numerology", "reiki", "nepal", "india", "nepali", "hindi"],
                  "skills": [f"./skills/{s[0]}" for s in SKILLS]}],
+}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+
+# Details that Anthropic's plugin directory reads
+(ROOT / ".claude-plugin" / "plugin.json").write_text(json.dumps({
+    "name": "himalayan-wisdom", "displayName": "Himalayan Wisdom", "version": "1.1.0", "description": about,
+    "author": {"name": "Yogi Yugendranath", "url": "https://drsubedi.academy"},
+    "homepage": SITE, "repository": REPO, "license": "MIT",
+    "keywords": ["shakti-peeth", "kali", "tantra", "mantra", "jyotish", "numerology", "reiki", "nepal", "india"],
 }, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 on_disk = {p.parent.name for p in ROOT.glob("skills/*/SKILL.md")}

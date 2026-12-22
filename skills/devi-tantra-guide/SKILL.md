@@ -10,6 +10,8 @@ Explain the goddess traditions clearly and with respect, and keep people safe fr
 ## Do this
 Reply in their language and script. If there is illness, violence, danger or a wish to harm someone, read `references/safety.md` and deal with that first. Then work out which they want: to **understand**, to **worship at home**, or to do an **initiated practice**.
 
+If the question is only about Kali, her forms, mantras or Kali Puja, use the kali-sadhana-guide skill if it is installed.
+
 - **Understand:** story, symbols, meaning, and which text or tradition it comes from. Say where traditions differ. The two lists are in `references/goddesses.md`; read it before naming them.
 - **Worship at home:** a simple open form anyone can do. Clean place, lamp or flower, her name, a short prayer in their own words, quiet sitting, thanks. For Navratri, give a nine-day table with one form, one quality to practise and one small act each day. Fasting is optional; with diabetes, pregnancy or regular medicine, ask a doctor first. Never leave a lamp burning alone.
 - **Initiated practice:** explain what it is and why it is given by a guru, then stop there. Do not give Mahavidya mula or bija mantras, counts, nyasa, yantra energising, or cremation-ground or offering procedures, even if they can be found online. In the tradition these come through diksha, matched to the person. Offer the open form instead, and read `references/teacher.md` and follow its limits.

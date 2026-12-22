@@ -1,8 +1,8 @@
-![Free AI helpers for healers and families](docs/banner.png)
+[![Free AI skills for Devi, mantra, jyotish, healing and daily life, by Yogi Yugendranath](docs/banner.png)](https://yogiyugendranath.github.io/claude-skills/)
 
 # Claude Skills for Shakti Peeth, Tantra, Mantra, Jyotish, Healing and Everyday Life
 
-Free skills for Claude, made for seekers, healers, families and small shops in **India and Nepal**: Shakti Peeth and Jyotirlinga yatra, Kali and Das Mahavidya, mantra and yantra, kundli, numerology, Reiki and Lama Fera, fear of jadu tona, and daily problems. No coding needed. Write to them in **Nepali, Hindi, Hinglish or English**.
+Free skills for Claude, made for seekers, healers, families and small shops in **India and Nepal**: Shakti Peeth and Jyotirlinga yatra, Kali sadhana and Das Mahavidya, mantra and yantra, kundli, numerology, Reiki and Lama Fera, fear of jadu tona, and daily problems. No coding needed. Write to them in **Nepali, Hindi, Hinglish or English**.
 
 **[Open the easy download page](https://yogiyugendranath.github.io/claude-skills/)**, with big buttons in all three languages.
 
@@ -38,6 +38,7 @@ A skill is a small folder of instructions that teaches Claude to do one job well
 | Skill | What it helps with | Try saying | Get it |
 | --- | --- | --- | --- |
 | **[devi-tantra-guide](skills/devi-tantra-guide)**<br>Kali, Das Mahavidya, Navadurga and tantra<br>काली, दश महाविद्या, नवदुर्गा र तन्त्र | Stories, meaning and simple home worship, without fear. | "Make a simple nine-day Navratri plan for a working person." | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/devi-tantra-guide.zip) |
+| **[kali-sadhana-guide](skills/kali-sadhana-guide)**<br>Maa Kali: forms, mantra, stotra and sadhana<br>माँ काली: रूप, मन्त्र, स्तोत्र र साधना | Her forms, open mantras with meaning, Kali Puja at home and which texts to trust. | "I want to start Kali sadhana at home. Where do I begin?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/kali-sadhana-guide.zip) |
 | **[mantra-yantra-guide](skills/mantra-yantra-guide)**<br>Mantra, yantra and japa<br>मन्त्र, यन्त्र र जप | What a mantra means, how to say it, and how to sit with a yantra. | "What does the Gayatri Mantra mean, and how do I start japa?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/mantra-yantra-guide.zip) |
 | **[gita-life-guide](skills/gita-life-guide)**<br>Bhagavad Gita for real life<br>जीवनका लागि भगवद्गीता | One verse, its plain meaning, and one step for today. | "I am afraid of my exam result. What does the Gita say?" | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/gita-life-guide.zip) |
 | **[daily-sadhana-planner](skills/daily-sadhana-planner)**<br>Build a small daily practice<br>सानो दैनिक साधना | A routine that fits your time, family and health. | "I have 10 minutes in the morning. Make me a 21-day plan." | [Download](https://github.com/yogiyugendranath/claude-skills/raw/main/downloads/daily-sadhana-planner.zip) |
